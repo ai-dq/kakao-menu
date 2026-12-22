@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "updatedAt": "2026-12-22T10:00:38+09:00",
+  "date": "2026-12-23",
+  "updatedAt": "2026-12-23T08:00:33+09:00",
   "combinedImage": "./images/menu-board.jpg",
   "menus": [
     {
@@ -8,7 +8,7 @@
       "name": "TheEatsFood",
       "displayName": "더이츠푸드",
       "sourcePage": "https://pf.kakao.com/_xeVwxnn",
-      "sourceImage": "https://k.kakaocdn.net/dn/boS4J0/dJMb999ZWFo/grXha6PJNlQrB19ENQU771/img_xl.jpg",
+      "sourceImage": "https://k.kakaocdn.net/dn/bFOzY9/dJMcahG2wrD/foGkgKgDocXbjDoLBYv6H0/img_xl.jpg",
       "image": "./images/theeatsfood.jpg",
       "naverMap": "https://map.naver.com/v5/search/더이츠푸드",
       "lat": 37.4849,
@@ -19,7 +19,7 @@
       "name": "Hanshin IT Cafeteria",
       "displayName": "한신IT 구내식당",
       "sourcePage": "https://pf.kakao.com/_QRALxb",
-      "sourceImage": "https://k.kakaocdn.net/dn/PXoaD/dJMcabmDtSp/jzoq1UKyjI1hCcxOnh3TX1/img_xl.jpg",
+      "sourceImage": "https://k.kakaocdn.net/dn/cUFjFb/dJMcad5F1oC/Lg7T7rnasrfgDYXgGl90Wk/img_xl.jpg",
       "image": "./images/hanshin-it-cafeteria.jpg",
       "naverMap": "https://map.naver.com/v5/search/한신IT구내식당",
       "lat": 37.4837,
@@ -30,7 +30,7 @@
       "name": "FoodFocus",
       "displayName": "푸드포커스",
       "sourcePage": "https://pf.kakao.com/_uxfhjG/posts",
-      "sourceImage": "https://k.kakaocdn.net/dn/sTb8H/dJMcai6WHAp/BdCqR9wuUWKV2eoQ4P5wQ1/img_xl.jpg",
+      "sourceImage": "https://k.kakaocdn.net/dn/bqoRws/dJMcahNKuRK/litHJLod8oHNRM8FgDHu10/img_xl.jpg",
       "image": "./images/foodfocus.jpg",
       "naverMap": "https://map.naver.com/v5/search/푸드포커스",
       "lat": 37.4843,
@@ -41,7 +41,7 @@
       "name": "온정 한식 뷔페",
       "displayName": "온정 한식 뷔페",
       "sourcePage": "https://pf.kakao.com/_BdwNn",
-      "sourceImage": "https://k.kakaocdn.net/dn/EHdu8/dJMcaanrCJE/yoVk71Jfg1P9KqomF0M0L1/img_xl.jpg",
+      "sourceImage": "https://k.kakaocdn.net/dn/bKt0U7/dJMcafidbsD/vHHdFJJmmKhuSSbt7I3Gt0/img_xl.jpg",
       "image": "./images/onjeong-hansik-buffet.jpg",
       "naverMap": "https://map.naver.com/v5/search/온정한식뷔페",
       "lat": 37.4850,
@@ -52,8 +52,8 @@
       "name": "윤쉐프 코오롱",
       "displayName": "윤쉐프 코오롱",
       "sourcePage": "https://pf.kakao.com/_Xxhxkhs",
-      "sourceImage": "https://k.kakaocdn.net/dn/cmHdsy/dJMcafWUuj4/cBZZBKjSeo2kQV3DUuaAZK/img_xl.jpg",
-      "image": "./images/yoonchef-kolon.jpg",
+      "sourceImage": null,
+      "image": null,
       "naverMap": "https://map.naver.com/v5/search/윤쉐프코오롱",
       "lat": 37.4853,
       "lng": 126.8931
@@ -63,8 +63,8 @@
       "name": "벽산더이룸",
       "displayName": "벽산더이룸",
       "sourcePage": "https://pf.kakao.com/_xdLzxgG",
-      "sourceImage": "https://k.kakaocdn.net/dn/cwxEFb/dJMcafo5PK9/pdKkxG2pp5QTRCFMknMPkK/img_xl.jpg",
-      "image": "./images/byeoksan-theeroom.jpg",
+      "sourceImage": null,
+      "image": null,
       "naverMap": "https://map.naver.com/v5/search/벽산더이룸",
       "lat": 37.4856,
       "lng": 126.8942
@@ -75,9 +75,9 @@
       "displayName": "kjfo_od (인스타그램)",
       "sourceLabel": "인스타그램",
       "sourcePage": "https://www.instagram.com/kjfo_od/",
-      "sourceImage": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/958125298_18113179724322426_5343969588799424079_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NzMyNTMzMTk3MDcwMzcwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0JHMUcifQ%3D%3D&_nc_ohc=xmqIwq2Bke4Q7kNvwHaHXCO&_nc_oc=AdpmlSGch7GyI4wNxxWdXZmHQlVlwK8485yeMuBXIYTv-PXwhzyLmfAy6IUfhwUaXWc&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=Bs6Cj1NoBzlLJv7g8JdeWA&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQWTl4Ml4eWeZ3CD3tYv04UIMSJvOZzQXylYrFvqjcW0eg&oe=6B2F8BBB",
-      "sourcePost": "https://www.instagram.com/p/DhOg-SOTsFd/",
-      "sourcePostedAt": "2026-12-21T22:08:17Z",
+      "sourceImage": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/957892351_18113338091322426_3103653489982543020_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODA1ODM0MDg2ODg4OTc4NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0JHMUcifQ%3D%3D&_nc_ohc=LCY3vFJDaqUQ7kNvwFSpUyT&_nc_oc=Adr_PmMbGxfQhGtvPB-vGVNjT2N0jSM8lR3_K3RwUg-3sscY_REcJavFeaL1SPsrdjw&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=7dHZRnnkJQdMbgKv-c2wLg&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQVzOAsFxsSqR4UDweihyuriNjPFlJH-GIlSU1QclA8jQw&oe=6B30EE5E",
+      "sourcePost": "https://www.instagram.com/p/DhRHo99TRy5/",
+      "sourcePostedAt": "2026-12-22T22:24:43Z",
       "image": "./images/kjfood.jpg"
     }
   ]
