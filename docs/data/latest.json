@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "updatedAt": "2027-01-01T08:00:48+09:00",
+  "updatedAt": "2027-01-01T10:00:37+09:00",
   "combinedImage": "./images/menu-board.jpg",
   "menus": [
     {
@@ -30,8 +30,8 @@
       "name": "FoodFocus",
       "displayName": "푸드포커스",
       "sourcePage": "https://pf.kakao.com/_uxfhjG/posts",
-      "sourceImage": null,
-      "image": null,
+      "sourceImage": "https://k.kakaocdn.net/dn/bZCCPi/dJMcadSbBOY/BGRWTiiZIC1e7Zp6kkCN5K/img_xl.jpg",
+      "image": "./images/foodfocus.jpg",
       "naverMap": "https://map.naver.com/v5/search/푸드포커스",
       "lat": 37.4843,
       "lng": 126.8963
@@ -63,8 +63,8 @@
       "name": "벽산더이룸",
       "displayName": "벽산더이룸",
       "sourcePage": "https://pf.kakao.com/_xdLzxgG",
-      "sourceImage": null,
-      "image": null,
+      "sourceImage": "https://k.kakaocdn.net/dn/7qITU/dJMcafpa4fe/RkXRxKa3E5hSRpuwHTJSb0/img_xl.jpg",
+      "image": "./images/byeoksan-theeroom.jpg",
       "naverMap": "https://map.naver.com/v5/search/벽산더이룸",
       "lat": 37.4856,
       "lng": 126.8942
@@ -75,7 +75,7 @@
       "displayName": "kjfo_od (인스타그램)",
       "sourceLabel": "인스타그램",
       "sourcePage": "https://www.instagram.com/kjfo_od/",
-      "sourceImage": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/958124623_18114761606322426_6986087980129889529_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mzg1MjAzODI5NDc2NjM0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0JHMUcifQ%3D%3D&_nc_ohc=gKCV1pRhDkIQ7kNvwG5gn8j&_nc_oc=AdpCKV_Mgi7PMLr2GKxYSEH_tQa1QWWL8QrlCcqe_aJWgQsLXNWEs35CCqkPsLJ-ziM&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=ViW82USA_tHokLqVRCwhMQ&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQYfv2Pk7_1xvzkaZOuzl5pncMaeWe3ytJOYHnuGIQpAnA&oe=6B3CCCC8",
+      "sourceImage": "https://scontent-ssn1-1.cdninstagram.com/v/t51.82787-15/958124623_18114761606322426_6986087980129889529_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mzg1MjAzODI5NDc2NjM0NA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuMTA1Ni5zZHIucmVndWxhcl9waG90by5DMy4hQWJDUXQ3a0JHMUcifQ%3D%3D&_nc_ohc=gKCV1pRhDkIQ7kNvwG5gn8j&_nc_oc=AdpCKV_Mgi7PMLr2GKxYSEH_tQa1QWWL8QrlCcqe_aJWgQsLXNWEs35CCqkPsLJ-ziM&_nc_zt=23&_nc_ht=scontent-ssn1-1.cdninstagram.com&_nc_gid=CV6UC1EsSTsVrUsrYbkVwQ&_nc_ss=7970f&_nc_ct=FQQlAhUKLDwVCBUCJQQAAAA&oh=00_AQb3TgJky0tUAhoznQf8O8f0fRjmYaMPgvv93Tfbcgh1Xg&oe=6B3CCCC8",
       "sourcePost": "https://www.instagram.com/p/Dhls-XKToMI/",
       "sourcePostedAt": "2026-12-30T22:15:47Z",
       "image": "./images/kjfood.jpg"
